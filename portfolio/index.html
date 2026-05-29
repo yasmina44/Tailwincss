@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Developer Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+
+<body class="bg-gray-950 text-white scroll-smooth">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-gray-900/80 backdrop-blur-lg border-b border-gray-800 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+      <!-- Logo -->
+      <h1 class="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
+        DevPortfolio
+      </h1>
+
+      <!-- Menu -->
+      <ul class="hidden md:flex gap-8 text-gray-300 font-medium">
+        <li><a href="#home" class="hover:text-cyan-400 transition">Home</a></li>
+        <li><a href="#about" class="hover:text-cyan-400 transition">About</a></li>
+        <li><a href="#skills" class="hover:text-cyan-400 transition">Skills</a></li>
+        <li><a href="#projects" class="hover:text-cyan-400 transition">Projects</a></li>
+        <li><a href="#contact" class="hover:text-cyan-400 transition">Contact</a></li>
+      </ul>
+
+      <!-- Button -->
+      <button class="bg-cyan-500 hover:bg-cyan-400 transition px-5 py-2 rounded-xl font-semibold shadow-lg shadow-cyan-500/30">
+        Hire Me
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section
+    id="home"
+    class="min-h-screen flex items-center justify-center px-6 pt-32"
+  >
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+
+      <!-- Left Side -->
+      <div>
+
+        <p class="text-cyan-400 uppercase tracking-widest mb-3">
+          Software Developer
+        </p>
+
+        <h1 class="text-5xl md:text-7xl font-extrabold leading-tight">
+          Hi, I'm
+          <span class="bg-gradient-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
+            Yasmina
+          </span>
+        </h1>
+
+        <p class="mt-6 text-gray-400 text-lg leading-relaxed">
+          I build modern, responsive, and scalable web applications using modern technologies like JavaScript, Tailwind CSS, React, and Node.js.
+        </p>
+
+        <!-- Buttons -->
+        <div class="mt-8 flex gap-4 flex-wrap">
+
+          <button class="bg-cyan-500 hover:bg-cyan-400 transition px-6 py-3 rounded-2xl font-semibold shadow-lg shadow-cyan-500/40">
+            View Projects
+          </button>
+
+          <button class="border border-gray-700 hover:border-cyan-400 hover:text-cyan-400 transition px-6 py-3 rounded-2xl font-semibold">
+            Download CV
+          </button>
+
+        </div>
+
+        <!-- Social Icons -->
+        <div class="flex gap-6 mt-10 text-2xl text-gray-400">
+
+          <a href="#" class="hover:text-cyan-400 transition">
+            <i class="fab fa-github"></i>
+          </a>
+
+          <a href="#" class="hover:text-cyan-400 transition">
+            <i class="fab fa-linkedin"></i>
+          </a>
+
+          <a href="#" class="hover:text-cyan-400 transition">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <a href="#" class="hover:text-cyan-400 transition">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Right Side Image -->
+      <div class="flex justify-center">
+
+        <div class="p-1 rounded-full bg-gradient-to-r from-cyan-400 to-purple-500 animate-pulse">
+
+          <img
+            src="./images/profile.png"
+            alt="Developer"
+            class="w-72 h-72 md:w-96 md:h-96 rounded-full object-cover border-4 border-gray-950 shadow-2xl"
+          />
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-24 px-6 bg-gray-900">
+
+    <div class="max-w-6xl mx-auto">
+
+      <h2 class="text-4xl font-bold text-center mb-14">
+        About Me
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+
+        <!-- Image -->
+        <img
+          src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1000&auto=format&fit=crop"
+          alt="Workspace"
+          class="rounded-3xl shadow-2xl"
+        />
+
+        <!-- Text -->
+        <div>
+
+          <p class="text-gray-400 leading-relaxed text-lg">
+            I am a passionate full-stack software developer focused on creating clean UI designs, responsive applications, and modern web experiences.
+          </p>
+
+          <div class="grid grid-cols-2 gap-6 mt-10">
+
+            <div class="bg-gray-800 p-6 rounded-2xl hover:-translate-y-2 transition duration-300 shadow-lg">
+              <h3 class="text-4xl font-bold text-cyan-400">
+                3+
+              </h3>
+
+              <p class="text-gray-400 mt-2">
+                Years Experience
+              </p>
+            </div>
+
+            <div class="bg-gray-800 p-6 rounded-2xl hover:-translate-y-2 transition duration-300 shadow-lg">
+              <h3 class="text-4xl font-bold text-purple-400">
+                50+
+              </h3>
+
+              <p class="text-gray-400 mt-2">
+                Projects Completed
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-24 px-6">
+
+    <div class="max-w-6xl mx-auto">
+
+      <h2 class="text-4xl font-bold text-center mb-16">
+        Skills
+      </h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fab fa-html5 text-5xl text-orange-500"></i>
+          <h3 class="mt-4 text-xl font-bold">HTML5</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fab fa-css3-alt text-5xl text-blue-500"></i>
+          <h3 class="mt-4 text-xl font-bold">CSS3</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fab fa-js text-5xl text-yellow-400"></i>
+          <h3 class="mt-4 text-xl font-bold">JavaScript</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fab fa-react text-5xl text-cyan-400"></i>
+          <h3 class="mt-4 text-xl font-bold">React</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fas fa-wind text-5xl text-cyan-300"></i>
+          <h3 class="mt-4 text-xl font-bold">Tailwind CSS</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fab fa-node text-5xl text-green-500"></i>
+          <h3 class="mt-4 text-xl font-bold">Node.js</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fas fa-database text-5xl text-pink-500"></i>
+          <h3 class="mt-4 text-xl font-bold">MongoDB</h3>
+        </div>
+
+        <div class="bg-gray-900 p-8 rounded-3xl text-center hover:scale-105 transition duration-300 shadow-xl">
+          <i class="fab fa-github text-5xl text-white"></i>
+          <h3 class="mt-4 text-xl font-bold">GitHub</h3>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
